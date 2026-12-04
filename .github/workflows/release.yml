@@ -108,7 +108,7 @@ jobs:
         env:
           TOKEN: ${{ secrets.ARMORY_RECORDER_PUBLISH_TOKEN }}
           ORIGIN_IP: ${{ secrets.ARMORY_ORIGIN_IP }}
-          SERVER: ${{ vars.ARMORY_SERVER || 'https://taskforcehalberd.org' }}
+          SERVER: ${{ vars.ARMORY_SERVER || 'https://usasoc.online' }}
           VERSION: ${{ steps.ver.outputs.version }}
         # The website takes at most 1 MB per request, so the zip goes up in chunks (POST start, PUT chunks, POST finish).
         run: |
